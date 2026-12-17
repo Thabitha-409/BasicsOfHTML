@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typo Elements</title>
+</head>
+
+<body>
+
+    <hr>
+    <header>
+        <h1>Student Details</h1>
+    </header>
+    <hr>
+
+    <p>
+        I am <strong>Dudi Thabitha</strong>,
+        currently studying E-2 CSE.
+    </p>
+
+    <br>
+
+    <pre>
+Lorem ipsum dolor sit amet consectetur,
+Reprehenderit natus illo nemo ut mollitia sit maxime
+obcaecati in tempora, porro laudantium.
+    </pre>
+
+    <blockquote>
+        dolore aliquam expedita, asperiores iusto.
+        Beatae eveniet fugiat impedit!
+    </blockquote>
+
+    <p>
+        Lorem, <sup>ipsum</sup> dolor sit amet
+        <mark>consectetur</mark> adipisicing elit.
+        Sequi nisi <sub>quis maxime</sub>,
+        similique repellat <small>sapiente</small>
+        veritatis consequuntur eaque animi at
+        <ins>libero</ins> earum soluta
+        <del>voluptates</del> tempora,
+        <em>quaerat cum nostrum</em> eum quod.
+    </p>
+
+    <img src="images.jpg" height="200" width="200" alt="Image">
+
+    <br><br>
+
+    <a href="https://google.com" target="_blank" title="Google">
+        Google
+    </a>
+
+    <hr>
+
+    <h3>Listen Music</h3>
+    <audio controls>
+        <source src="Birds.mp3" type="audio/mpeg">
+    </audio>
+    <hr>
+
+    
+
+    <h3>Watch Videos</h3>
+
+    <video width="400" height="200" controls poster="Simple.webp" playsinline>
+        <source src="Glass.mp4" type="video/mp4">
+        
+  </video>
+
+  <hr>
+  <h3>Video song</h3>
+  <video controls width="400" height="200" controls>
+    <source src="song.mp4" type="video/mp4">
+    <track src="captions.vtt" kind="subtitles" srclang="en" label="English" default>
+  </video>
+<hr>
+
+<h3>Iframes</h3>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/A5qOKwM2yuM?si=IwcqeQAP2_JFz3rQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br><br>
+    <hr>
+
+    <h3>Types Of Lists</h3>
+
+    <ol type="a">
+        <li>Apple</li>
+        <ul type="square">
+            <li>ant</li>
+            <li>app</li>
+        </ul>
+        <li>Banana</li>
+
+        <li>Cherry</li>
+        <ol type="I">
+            <li>cat</li>
+            <li>cup</li>
+        </ol>
+        <li>Mango</li>
+    </ol>
+
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <ol type="i" start="5">
+            <li>bat</li>
+            <li>ball</li>
+        </ol>
+        <li>Cherry</li>
+        <li>Mango</li>
+    </ul>
+
+    <dl>
+        <dt><mark>HTML</mark></dt>
+        <dd>Hyper Text Markup Language</dd>
+
+        <dt><em>CSS</em></dt>
+        <dd>Cascading Style Sheet</dd>
+
+        <dt><strong>JS</strong></dt>
+        <dd>JavaScript</dd>
+    </dl>
+
+    <hr>
+
+    <!-- First Table -->
+    <h3>Tables</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Group</th>
+                <th>Language</th>
+                <th>Done</th>
+                <th>Passed</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="5">2022</td>
+                <td rowspan="2">Elzero</td>
+                <td>HTML</td>
+                <td colspan="2">Yes</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td colspan="2">Yes</td>
+            </tr>
+
+            <tr>
+                <td rowspan="3">Heros</td>
+                <td>JS</td>
+                <td>Yes</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>PHP</td>
+                <td>Yes</td>
+                <td>No</td>
+            </tr>
+
+            <tr>
+                <td>Python</td>
+                <td>No</td>
+                <td>No</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><br>
+
+    <!-- Second Table -->
+    <table border="1">
+
+        <caption>
+            RoomMates And Branch And Section
+        </caption>
+
+        <colgroup>
+            <col style="background-color:aqua">
+            <col style="background-color:rgb(142, 7, 204)">
+            <col style="background-color:rgb(224, 16, 196)">
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th>RoomMates</th>
+                <th>Branch</th>
+                <th>Section</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Thabitha</td>
+                <td>CSE</td>
+                <td>1</td>
+            </tr>
+
+            <tr>
+                <td>Likitha</td>
+                <td>ECE</td>
+                <td>2</td>
+            </tr>
+
+            <tr>
+                <td>Abitha</td>
+                <td>EEE</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>Varsha</td>
+                <td>MME</td>
+                <td>2</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="2">Total Members</td>
+                <td>4</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+</html>
